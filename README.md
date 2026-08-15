@@ -1,11 +1,11 @@
-﻿# NEXUS-SHIELD
+# NEXUS-SHIELD
 ## Self-Validating Live Intelligence Agent
 
 > Project 9 — Advanced GenAI / Agentic AI Portfolio
 
 ## Status
 
-**Phase 0 — Foundation**
+**Phase 0 — Foundation — COMPLETE**
 
 Implementation has not started.
 
@@ -113,3 +113,26 @@ These final documents are intentionally not produced during development.
 ## License
 
 To be decided before public release.
+
+## Credential Strategy
+
+Real external API credentials are intentionally deferred until the
+**Final Validation & Verification Gate**.
+
+Development and automated tests therefore do not require an Anthropic
+API key.
+
+At final validation, real credentials will be configured locally and
+the following will be verified:
+
+- Real API connectivity
+- Authentication
+- Model availability
+- Response correctness
+- Token usage
+- Latency
+- Timeout behavior
+- External API failure handling
+- End-to-end integration
+
+**API keys must never be committed to Git.**
