@@ -1,5 +1,11 @@
 """Evidence acquisition package."""
 
+from nexus_shield.acquisition.api_models import (
+    ExternalApiResponse,
+    ExternalApiStatus,
+)
+from nexus_shield.acquisition.api_normalization import ExternalApiNormalizer
+from nexus_shield.acquisition.external_api import ExternalApiAcquirer
 from nexus_shield.acquisition.interface import EvidenceAcquirer
 from nexus_shield.acquisition.local_text import LocalTextAcquirer
 from nexus_shield.acquisition.models import (
@@ -17,6 +23,10 @@ __all__ = [
     "AcquisitionResult",
     "AcquisitionStatus",
     "EvidenceAcquirer",
+    "ExternalApiAcquirer",
+    "ExternalApiNormalizer",
+    "ExternalApiResponse",
+    "ExternalApiStatus",
     "LocalTextAcquirer",
     "WebAcquirer",
     "WebAcquisitionResult",
