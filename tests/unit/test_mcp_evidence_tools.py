@@ -64,6 +64,7 @@ async def test_integrated_mcp_discovers_evidence_tools() -> None:
 
     assert tools == [
         "external_api_evidence",
+        "live_weather",
         "web_evidence",
     ]
 

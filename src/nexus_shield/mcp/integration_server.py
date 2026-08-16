@@ -7,6 +7,7 @@ from typing import Any
 from mcp.server import MCPServer
 
 from nexus_shield.mcp.evidence_tools import register_evidence_tools
+from nexus_shield.mcp.live_weather import register_live_weather_tool
 
 
 def create_integrated_server() -> MCPServer[Any]:
@@ -17,6 +18,7 @@ def create_integrated_server() -> MCPServer[Any]:
         version="0.1.0",
     )
 
-    register_evidence_tools(server)
+    evidence = register_evidence_tools(server)
+    register_live_weather_tool(server, evidence)
 
     return server
